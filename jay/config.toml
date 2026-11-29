@@ -17,6 +17,7 @@ keymap.rmlvo = {
 on-graphics-initialized = [
     { type = "exec", exec = ["noctalia", "--daemon"] },
     { type = "show-workspace", name = "1", output.connector = "DP-1" },
+    { type = "show-workspace", name = "2", output.connector = "DP-2" },
 ]
 
 # -- Enable/disable Jay's default bar and also window title bars.
@@ -92,13 +93,30 @@ y = 1080
 # enabled = true
 
 
-# -- https://mahkoh.github.io/jay/book/configuration/theme.html --
-[theme]
-container-borders = "full"
-border-width = 4
-focused-border-color = "#89B482"
-attention-requested-bg-color = "#EA6962"
-highlight-color = "#D8A657"
+[theme] 
+# -- Existing border settings 
+container-borders = "full" 
+border-width = 4 
+focused-border-color = "#89B482" 
+attention-requested-bg-color = "#EA6962" 
+highlight-color = "#D8A657" 
+
+# # -- Tab Header Sizing & Font 
+# title-height = 14  # Height of tab headers in pixels 
+# title-font = "Inter 10"  # Font family and size (or "Noto Sans 10") 
+# show-window-icons = true # Shows app icon next to each window title 
+#
+# # -- Active Tab (currently focused window) 
+# focused-title-bg-color = "#89B482"  # Gruvbox green accent 
+# focused-title-text-color = "#1E1E2E"  # Dark readable text 
+#
+# # -- Inactive Tabs (other windows behind it) 
+# unfocused-title-bg-color = "#282828"  # Dark surface color 
+# unfocused-title-text-color = "#A89984"  # Muted grey text 
+#
+# # -- Focused Inactive Tab (last active tab if you switch to another monitor) 
+# focused-inactive-title-bg-color = "#3C3836" 
+# focused-inactive-title-text-color = "#D4BE98"
 
 # -- https://mahkoh.github.io/jay/book/configuration/environment.html --
 # -- Set your environment-variables below.
@@ -128,7 +146,7 @@ logo-shift-Right = "move-right"
 
 logo-Tab = "focus-next"
 logo-shift-Tab = "focus-prev"
-
+    
 logo-b = "split-horizontal"
 logo-v = "split-vertical"
 logo-t = "toggle-split"
