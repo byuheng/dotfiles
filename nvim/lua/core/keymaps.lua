@@ -87,6 +87,15 @@ vim.keymap.set('n', '<leader>tx', ':tabclose<CR>', opts)
 vim.keymap.set('n', '<leader>tn', ':tabn<CR>', opts)
 vim.keymap.set('n', '<leader>tp', ':tabp<CR>', opts)
 
+-- Word operator shortcuts
+
+vim.keymap.set('n', 'cv', 'cw', opts) -- Change word
+vim.keymap.set('n', 'civ', 'ciw', opts) -- Change inner word
+vim.keymap.set('n', 'cav', 'caw', opts) -- Change a word
+vim.keymap.set('n', 'vc', 'vw', opts) -- Visual word
+vim.keymap.set('n', 'vic', 'viw', opts) -- Visual inner word
+vim.keymap.set('n', 'vac', 'vaw', opts) -- Visual a word
+
 -- Text editing enhancements
 
 -- Delete single character without copying
