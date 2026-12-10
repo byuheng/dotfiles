@@ -35,7 +35,7 @@ vim.keymap.set('n', 'gx', function()
   vim.ui.open(vim.fn.expand '<cfile>')
 end, { desc = 'Open with system default' })
 
--- Visual Mode: dpen current selection
+-- Visual Mode: open current selection
 vim.keymap.set('v', 'gx', function()
   local pos1 = vim.fn.getpos 'v'
   local pos2 = vim.fn.getpos '.'
@@ -95,6 +95,9 @@ vim.keymap.set('n', 'cav', 'caw', opts) -- Change a word
 vim.keymap.set('n', 'vc', 'vw', opts) -- Visual word
 vim.keymap.set('n', 'vic', 'viw', opts) -- Visual inner word
 vim.keymap.set('n', 'vac', 'vaw', opts) -- Visual a word
+
+-- Visaul backward to char
+vim.keymap.set('n', '<leader>fv' 'vF' { desc = 'Visual backward to char'})
 
 -- Text editing enhancements
 
@@ -162,7 +165,7 @@ end, { desc = 'Toggle diagnostics' })
 -- Diagnostic keymaps
 vim.keymap.set('n', '[d', function()
   vim.diagnostic.jump { count = -1, float = true }
-end, { desc = 'Go to next diagnostic message' })
+end, { desc = 'Go to previous diagnostic message' })
 
 vim.keymap.set('n', ']d', function()
   vim.diagnostic.jump { count = 1, float = true }
