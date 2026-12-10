@@ -97,7 +97,7 @@ vim.keymap.set('n', 'vic', 'viw', opts) -- Visual inner word
 vim.keymap.set('n', 'vac', 'vaw', opts) -- Visual a word
 
 -- Visaul backward to char
-vim.keymap.set('n', '<leader>fv' 'vF' { desc = 'Visual backward to char'})
+vim.keymap.set('n', '<leader>fv', 'vF', { desc = 'Visual backward to char'})
 
 -- Text editing enhancements
 
