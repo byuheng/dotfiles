@@ -97,7 +97,7 @@ vim.keymap.set('n', 'vic', 'viw', opts) -- Visual inner word
 vim.keymap.set('n', 'vac', 'vaw', opts) -- Visual a word
 
 -- Visaul backward to char
-vim.keymap.set('n', '<leader>fv', 'vF', { desc = 'Visual backward to char'})
+vim.keymap.set('n', '<leader>fv', 'vF', { desc = 'Visual backward to char' })
 
 -- Text editing enhancements
 
@@ -139,8 +139,8 @@ vim.keymap.set('n', '<leader>lw', '<cmd>set wrap!<CR>', opts)
 -- Clipboard --
 
 -- Yank to system clipboard
---vim.keymap.set({ 'n', 'v' }, '<leader>y', '"+y') -- Manual practice
---vim.keymap.set('n', '<leader>Y', '"+Y') -- Manual practice
+vim.keymap.set({ 'n', 'v' }, '<leader>y', '"+y') -- Manual practice
+vim.keymap.set('n', '<leader>Y', '"+Y') -- Manual practice
 
 -- Toggle spell check --
 vim.keymap.set('n', '<leader>sc', function()
