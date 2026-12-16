@@ -139,12 +139,13 @@ vim.keymap.set('n', '<leader>lw', '<cmd>set wrap!<CR>', opts)
 -- Clipboard --
 
 -- Yank to system clipboard
-vim.keymap.set({ 'n', 'v' }, '<leader>y', '"+y') -- Manual practice
-vim.keymap.set('n', '<leader>Y', '"+Y') -- Manual practice
+vim.keymap.set({ 'n', 'v' }, '<leader>y', '"+y')
+vim.keymap.set('n', '<leader>Y', '"+Y')
 
 -- Toggle spell check --
 vim.keymap.set('n', '<leader>sc', function()
   vim.opt_local.spell = not vim.opt_local.spell:get()
+  vim.notify('Spellcheck: ' .. (vim.wo.spell and 'ON' or 'OFF'))
 end, { desc = 'Toggle spell check' })
 
 -- Diagnostics --
