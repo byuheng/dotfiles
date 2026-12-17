@@ -102,10 +102,10 @@ vim.keymap.set('n', '<leader>fv', 'vF', { desc = 'Visual backward to char' })
 -- Text editing enhancements
 
 -- Delete single character without copying
-vim.keymap.set('n', 'x', '<cmd>normal! "_x<CR>', opts)
-
--- Delete visually selected text without affecting registers
-vim.keymap.set('v', 'x', '"_d', { noremap = true, silent = true })
+-- vim.keymap.set('n', 'x', '<cmd>normal! "_x<CR>', opts)
+--
+-- -- Delete visually selected text without affecting registers
+-- vim.keymap.set('v', 'x', '"_d', { noremap = true, silent = true })
 
 -- Increment/decrement numbers
 --vim.keymap.set('n', '<leader>+', '<C-a>', opts) -- Inconvenient layer access
