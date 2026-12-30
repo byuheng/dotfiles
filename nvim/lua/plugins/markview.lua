@@ -17,28 +17,28 @@ return {
         modes = { 'n', 'no', 'c' }, -- Normal, operator-pending, command modes
 
         -- Callbacks for custom behavior
-        -- callbacks = {
-        --   on_enable = function(_, wins)
-        --     for _, win in ipairs(wins) do
-        --       vim.wo[win].conceallevel = 3
-        --     end
-        --   end,
-        --   on_disable = function(_, wins)
-        --     for _, win in ipairs(wins) do
-        --       vim.wo[win].conceallevel = 0
-        --     end
-        --   end,
-        --   on_hybrid_enable = function(_, wins)
-        --     for _, win in ipairs(wins) do
-        --       vim.wo[win].concealcursor = 'nc'
-        --     end
-        --   end,
-        --   on_hybrid_disable = function(_, wins)
-        --     for _, win in ipairs(wins) do
-        --       vim.wo[win].concealcursor = 'nc'
-        --     end
-        --   end,
-        -- },
+        callbacks = {
+          on_enable = function(_, wins)
+            for _, win in ipairs(wins) do
+              vim.wo[win].conceallevel = 3
+            end
+          end,
+          on_disable = function(_, wins)
+            for _, win in ipairs(wins) do
+              vim.wo[win].conceallevel = 0
+            end
+          end,
+          on_hybrid_enable = function(_, wins)
+            for _, win in ipairs(wins) do
+              vim.wo[win].concealcursor = 'nc'
+            end
+          end,
+          on_hybrid_disable = function(_, wins)
+            for _, win in ipairs(wins) do
+              vim.wo[win].concealcursor = 'nc'
+            end
+          end,
+        },
       },
 
       -- Markdown block elements
@@ -69,7 +69,7 @@ return {
         -- Block quotes with callout support
         block_quotes = {
           enable = true,
-          wrap = true,
+          wrap = false,
           default = {
             border = '▋',
             hl = 'MarkviewBlockQuoteDefault',
@@ -79,9 +79,9 @@ return {
         -- List items
         list_items = {
           enable = true,
-          wrap = true,
-          indent_size = 2,
-          shift_width = 2,
+          wrap = false,
+          -- indent_size = 2,
+          -- shift_width = 2,
 
           marker_minus = {
             add_padding = true,
@@ -113,15 +113,15 @@ return {
           enable = true,
           -- Use simple ASCII for compatibility
           unchecked = { text = '', hl = 'MarkviewPalette0Fg', scope_hl = 'Normal' }, -- Uncompleted task - '', '󰄱'
-          checked = { text = '', hl = 'MarkviewPalette4Fg', scope_hl = 'Normal' }, -- Completed task - '', '󰄲'
+          checked = { text = '', hl = 'MarkviewPalette4Fg', scope_hl = 'Normal' }, -- Completed task - '', '', '󰄲'
 
           -- Additional states (these match the spec)
-          ['/'] = { text = '󰿟', hl = 'MarkviewPalette2Fg' }, -- Task in progress - '󰿟'
-          ['o'] = { text = '󰄰', hl = 'MarkviewPalette3Fg' }, -- Event - '󰄰'
+          ['/'] = { text = '', hl = 'MarkviewPalette2Fg' }, -- Task in progress - '󰿟', ''
+          ['o'] = { text = '', hl = 'MarkviewPalette3Fg' }, -- Event - '󰄰'
           ['h'] = { text = '󱎖', hl = 'MarkviewPalette2Fg' }, -- Event in progress - '󱎖'
           ['O'] = { text = '󰄯', hl = 'MarkviewPalette4Fg' }, -- Event completed - '󰄯'
-          ['>'] = { text = '>', hl = 'MarkviewPalette0Fg' }, -- Migrated - '󱞩', ''
-          ['<'] = { text = '<', hl = 'MarkviewPalette0Fg' }, -- Unscheduled - '󱞥'
+          ['>'] = { text = '', hl = 'MarkviewPalette0Fg' }, -- Migrated - '󰥭', '', '󱞩', ''
+          ['<'] = { text = '', hl = 'MarkviewPalette0Fg' }, -- Unscheduled - '󰥼', '' '󱞥'
           ['c'] = { text = '', hl = 'MarkviewPalette0Fg', scope_hl = 'MarkviewCheckboxStriked' }, -- Cancelled, '', ''
         },
 

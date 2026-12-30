@@ -12,10 +12,8 @@ return {
   -- },
   ---@module 'obsidian'
   ---@type obsidian.config
-  ui = {
-    enable = true,
-  },
   opts = {
+    ui = { enable = false },
     -- Workspace configuration
     workspaces = {
       {

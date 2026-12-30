@@ -59,7 +59,7 @@ vim.o.splitbelow = true -- Open horizontal splits below the current window
 vim.o.splitright = true -- Open vertical splits to the right of the current window
 
 -- Conceal & Formatting
-vim.o.conceallevel = 0 -- Disable conceal; show all text
+vim.o.conceallevel = 2 -- Disable conceal; show all text
 vim.opt.formatoptions:remove { 'c', 'r', 'o' } -- Disable automatic insertion of comment leaders during auto-wrapping, pressing Enter in insert mode, or opening new lines with 'o'/'O' in normal mode
 
 -- Spell check
