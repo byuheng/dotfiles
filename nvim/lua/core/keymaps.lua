@@ -92,12 +92,15 @@ vim.keymap.set('n', '<leader>tp', ':tabp<CR>', opts)
 vim.keymap.set('n', 'cv', 'cw', opts) -- Change word
 vim.keymap.set('n', 'civ', 'ciw', opts) -- Change inner word
 vim.keymap.set('n', 'cav', 'caw', opts) -- Change a word
+vim.keymap.set('n', 'dc', 'dw', opts) -- Delete word
+vim.keymap.set('n', 'dic', 'diw', opts) -- Delete inner word
+vim.keymap.set('n', 'dac', 'daw', opts) -- Delete a word
 vim.keymap.set('n', 'vc', 'vw', opts) -- Visual word
 vim.keymap.set('n', 'vic', 'viw', opts) -- Visual inner word
 vim.keymap.set('n', 'vac', 'vaw', opts) -- Visual a word
 
 -- Visaul backward to char
-vim.keymap.set('n', '<leader>fv', 'vF', { desc = 'Visual backward to char' })
+-- vim.keymap.set('n', '<leader>fv', 'vF', { desc = 'Visual backward to char' })
 
 -- Text editing enhancements
 
@@ -116,8 +119,8 @@ vim.keymap.set('n', '<leader>fv', 'vF', { desc = 'Visual backward to char' })
 --vim.keymap.set('i', 'kj', '<ESC>', opts) -- Inconvenient key presses
 
 -- Stay in indent mode
---vim.keymap.set('v', '<', '<gv', opts) -- Manual practice
---vim.keymap.set('v', '>', '>gv', opts) -- Manual practice
+vim.keymap.set('v', '<', '<gv', opts) -- Manual practice
+vim.keymap.set('v', '>', '>gv', opts) -- Manual practice
 
 -- Move current line up/down in normal mode
 vim.keymap.set('n', '<A-j>', ':m .+1<CR>==', opts)
