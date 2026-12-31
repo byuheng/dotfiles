@@ -80,8 +80,8 @@ return {
         list_items = {
           enable = true,
           wrap = false,
-          -- indent_size = 2,
-          -- shift_width = 2,
+          indent_size = ' ',
+          shift_width = ' ',
 
           marker_minus = {
             add_padding = true,
@@ -135,9 +135,9 @@ return {
 
         -- Links
         hyperlinks = {
-          enable = false,
+          enable = true,
           default = {
-            icon = ' ', -- ' ', '󰌷 '
+            icon = ' ', --' ', ' ', '󰌷 '
             hl = 'MarkviewPalette3Fg',
           },
         },
